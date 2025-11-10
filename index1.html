@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="">
+
+        <select name="" id="">
+            <option value="English">English</option>
+            <option value="Science">Science</option>
+            <option value="Maths">Maths</option>
+            <option value="Social science">Social science</option>
+        </select>
+        <input type="number" id="sub1">
+        <br>
+        <select name="" id="">
+            <option value="English">English</option>
+            <option value="Science">Science</option>
+            <option value="Maths">Maths</option>
+            <option value="Social science">Social science</option>
+        </select>
+        <input type="number" id="sub2"><br>
+        <select name="" id="">
+            <option value="English">English</option>
+            <option value="Science">Science</option>
+            <option value="Maths">Maths</option>
+            <option value="Social science">Social science</option>
+        </select>
+        <input type="number" id="sub3">
+        <br>
+        <select name="" id="">
+            <option value="English">English</option>
+            <option value="Science">Science</option>
+            <option value="Maths">Maths</option>
+            <option value="Social science">Social science</option>
+        </select>
+        <input type="number" id="sub4">
+    </form>
+    <button type="submit" onclick="getsubject()">Click Me!</button>
+
+    <script>
+        function getsubject() {
+            var s1 = parseInt(document.getElementById("sub1").value)
+            var s2 = parseInt(document.getElementById("sub2").value)
+            var s3 = parseInt(document.getElementById("sub3").value)
+            var s4 = parseInt(document.getElementById("sub4").value)
+            var total = s1 + s2 + s3 + s4
+            var percentage = (total / 100)
+            document.write("Your pencetage is " + percentage)
+        }
+    </script>
+</body>
+
+</html>
